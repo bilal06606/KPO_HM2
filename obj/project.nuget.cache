@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "nyGz+ya+DOw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Bilal\\Downloads\\FinanceAccounting_shortid\\FinanceAccounting\\FinanceAccounting.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Bilal\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.0\\microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "C:\\Users\\Bilal\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\Bilal\\.nuget\\packages\\yamldotnet\\16.0.0\\yamldotnet.16.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
